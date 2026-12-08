@@ -11,30 +11,33 @@
   <b>Open to internships and full-time roles.</b>
 </p>
 
-## 🚀 Featured project: <a href="https://github.com/abhinav-vollala/placement-portal">College Placement Portal</a>
-
-<p>One platform for <b>students</b>, <b>recruiters</b> and <b>admins</b>, with role-based login, server-side eligibility checks, and tests run by GitHub Actions.</p>
+## 🚀 Featured projects
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/portal-student-dash.png" alt="Student dashboard"><p align="center"><b>Student dashboard</b></p></td>
-    <td width="50%"><img src="assets/portal-student-jobs.png" alt="Job listings with eligibility rules"><p align="center"><b>Jobs and eligibility</b></p></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/portal-recruiter-dash.png" alt="Recruiter dashboard"><p align="center"><b>Recruiter dashboard</b></p></td>
-    <td width="50%"><img src="assets/portal-admin-dash.png" alt="Admin overview"><p align="center"><b>Admin overview</b></p></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abhinav-vollala/placement-portal"><img src="assets/portal-student-dash.png" alt="College Placement Portal student dashboard"></a>
+      <h3>College Placement Portal</h3>
+      One platform for students, recruiters and admins, with role-based login and server-side eligibility checks.<br><br>
+      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>PostgreSQL</code><br><br>
+      <a href="https://github.com/abhinav-vollala/placement-portal">View code →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abhinav-vollala/ResumeMatch-AI"><img src="assets/resume-result.png" alt="Resume Match Maker result screen"></a>
+      <h3>Resume Match Maker</h3>
+      Scores a resume against a job description and explains which skills match and which are missing.<br><br>
+      <code>FastAPI</code> <code>Sentence Transformers</code> <code>Next.js</code><br><br>
+      <a href="https://github.com/abhinav-vollala/ResumeMatch-AI">View code →</a>
+    </td>
   </tr>
 </table>
-
-<p align="center"><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code> <code>GitHub Actions</code></p>
 
 ## 🧩 More projects
 
 <table>
   <tr>
-    <td width="33%" valign="top"><h3>🍔 FoodForU</h3>Food delivery app with cart and user login.<br><br><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code><br><br><sub>Code coming soon</sub></td>
-    <td width="33%" valign="top"><h3>📄 Resume Match Maker</h3>Scores resumes against job descriptions and explains why.<br><br><code>FastAPI</code> <code>Sentence Transformers</code> <code>Next.js</code><br><br><a href="https://github.com/abhinav-vollala/ResumeMatch-AI">View code →</a></td>
-    <td width="33%" valign="top"><h3>🩺 Diabetes Prediction</h3>Predicts diabetes risk from user input.<br><br><code>Python</code> <code>scikit-learn</code> <code>Flask</code><br><br><sub>Code coming soon</sub></td>
+    <td width="50%" valign="top"><h3>🍔 FoodForU</h3>Food delivery app with cart and user login.<br><br><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code><br><br><sub>Code coming soon</sub></td>
+    <td width="50%" valign="top"><h3>🩺 Diabetes Prediction</h3>Predicts diabetes risk from user input.<br><br><code>Python</code> <code>scikit-learn</code> <code>Flask</code><br><br><sub>Code coming soon</sub></td>
   </tr>
 </table>
 
