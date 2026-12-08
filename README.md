@@ -13,24 +13,37 @@
 
 ## 🚀 Featured projects
 
+### <a href="https://github.com/abhinav-vollala/placement-portal">College Placement Portal</a>
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abhinav-vollala/placement-portal"><img src="assets/portal-student-dash.png" alt="College Placement Portal student dashboard"></a>
-      <h3>College Placement Portal</h3>
-      One platform for students, recruiters and admins, with role-based login and server-side eligibility checks.<br><br>
-      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>PostgreSQL</code><br><br>
-      <a href="https://github.com/abhinav-vollala/placement-portal">View code →</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abhinav-vollala/ResumeMatch-AI"><img src="assets/resume-result.png" alt="Resume Match Maker result screen"></a>
-      <h3>Resume Match Maker</h3>
-      Scores a resume against a job description and explains which skills match and which are missing.<br><br>
-      <code>FastAPI</code> <code>Sentence Transformers</code> <code>Next.js</code><br><br>
-      <a href="https://github.com/abhinav-vollala/ResumeMatch-AI">View code →</a>
-    </td>
+    <td width="50%"><img src="assets/portal-student-dash.png" alt="Student dashboard"><p align="center"><b>Student dashboard</b></p></td>
+    <td width="50%"><img src="assets/portal-student-jobs.png" alt="Jobs and eligibility"><p align="center"><b>Jobs and eligibility</b></p></td>
   </tr>
 </table>
+
+One platform for <b>students</b>, <b>recruiters</b> and <b>admins</b>, with role-based login, server-side eligibility checks, and tests run by GitHub Actions.
+
+<code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code>
+
+<a href="https://github.com/abhinav-vollala/placement-portal">View code →</a>
+
+<br>
+
+### <a href="https://github.com/abhinav-vollala/ResumeMatch-AI">Resume Match Maker</a>
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/resume-home.png" alt="Home page"><p align="center"><b>Home page</b></p></td>
+    <td width="50%"><img src="assets/resume-result.png" alt="Match score"><p align="center"><b>Match score</b></p></td>
+  </tr>
+</table>
+
+Scores a resume against a job description and explains which <b>skills match</b> and which are <b>missing</b>, using six weighted signals.
+
+<code>FastAPI</code> <code>Python</code> <code>Sentence Transformers</code> <code>scikit-learn</code> <code>Next.js</code> <code>TypeScript</code>
+
+<a href="https://github.com/abhinav-vollala/ResumeMatch-AI">View code →</a>
 
 ## 🧩 More projects
 
