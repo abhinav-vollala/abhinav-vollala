@@ -33,7 +33,7 @@
 <table>
   <tr>
     <td width="33%" valign="top"><h3>🍔 FoodForU</h3>Food delivery app with cart and user login.<br><br><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code><br><br><sub>Code coming soon</sub></td>
-    <td width="33%" valign="top"><h3>📄 Resume Match Maker</h3>Scores resumes against job descriptions.<br><br><code>Python</code> <code>TF-IDF</code> <code>Cosine similarity</code><br><br><sub>Code coming soon</sub></td>
+    <td width="33%" valign="top"><h3>📄 Resume Match Maker</h3>Scores resumes against job descriptions and explains why.<br><br><code>FastAPI</code> <code>Sentence Transformers</code> <code>Next.js</code><br><br><a href="https://github.com/abhinav-vollala/ResumeMatch-AI">View code →</a></td>
     <td width="33%" valign="top"><h3>🩺 Diabetes Prediction</h3>Predicts diabetes risk from user input.<br><br><code>Python</code> <code>scikit-learn</code> <code>Flask</code><br><br><sub>Code coming soon</sub></td>
   </tr>
 </table>
