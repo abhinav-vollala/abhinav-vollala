@@ -1,4 +1,4 @@
-<img src="assets/banner-clean.svg" width="100%" alt="Abhinav Vollala, Full-Stack Developer and AI/ML student">
+<img src="assets/banner-left.svg" width="100%" alt="Abhinav Vollala, Full-Stack Developer and AI/ML student">
 
 <p align="center">
   <a href="https://abhinav-vollala.github.io/Abhinav_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff7a1a?style=for-the-badge" alt="Portfolio"></a>

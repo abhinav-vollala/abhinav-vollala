@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abhinav Vollala, Full-Stack Developer and AI/ML student">
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#121212" stroke="#2a2a2a"/>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="64" y="82" font-size="22" fill="#a3a3a3">Hi, I am</text>
+    <text x="64" y="148" font-size="60" font-weight="700" fill="#f3f3f3">Abhinav Vollala</text>
+    <text x="64" y="200" font-size="34" font-weight="700" fill="#ff7a1a">Full-Stack Developer</text>
+    <text x="64" y="248" font-size="19" fill="#a3a3a3">React  &#8226;  Node.js  &#8226;  TypeScript  &#8226;  Python  &#8226;  Machine Learning</text>
+  </g>
+</svg>
