@@ -1,9 +1,9 @@
 <img src="assets/banner.svg" width="100%" alt="Abhinav Vollala, Full-Stack Developer and AI/ML student">
 
 <p align="center">
-  <a href="https://abhinav-vollala.github.io/Abhinav_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/abhinav-vollala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:abhinavvollala@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://abhinav-vollala.github.io/Abhinav_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff7a1a?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/abhinav-vollala"><img src="https://img.shields.io/badge/LinkedIn-1d1d1d?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:abhinavvollala@gmail.com"><img src="https://img.shields.io/badge/Email-1d1d1d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
