@@ -49,7 +49,7 @@ Scores a resume against a job description and explains which <b>skills match</b>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><h3>🍔 FoodForU</h3>Food delivery app with cart and user login.<br><br><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code><br><br><sub>Code coming soon</sub></td>
+    <td width="50%" valign="top"><h3>🍔 <a href="https://github.com/abhinav-vollala/FoodForU">FoodForU</a></h3>Food delivery app with coupons, server-side pricing and a live map that follows your rider, plus an admin dashboard.<br><br><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Socket.IO</code><br><br><a href="https://github.com/abhinav-vollala/FoodForU">View code →</a></td>
     <td width="50%" valign="top"><h3>🩺 Diabetes Prediction</h3>Predicts diabetes risk from user input.<br><br><code>Python</code> <code>scikit-learn</code> <code>Flask</code><br><br><sub>Code coming soon</sub></td>
   </tr>
 </table>
