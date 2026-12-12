@@ -97,6 +97,7 @@ Food delivery app with <b>coupons</b>, <b>server-side pricing</b> and a <b>live 
 
 <ul>
   <li><b>Software Development Intern, Upskillink</b>: React interfaces, REST API integration, Redux, Agile teamwork</li>
+  <li><b>Artificial Intelligence Fundamentals</b>, IBM SkillsBuild (Dec 2026)</li>
   <li><b>Python for Data Science</b>, NPTEL</li>
   <li><b>Introduction to Cybersecurity</b>, Cisco Networking Academy</li>
 </ul>
